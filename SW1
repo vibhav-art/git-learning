@@ -2,3 +2,6 @@ hostname SW1
 
 
 vlan 100
+
+
+mpls 1234
