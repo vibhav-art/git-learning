@@ -1,3 +1,2 @@
 router bgp
-
-1st mpls commit
+router ospf
